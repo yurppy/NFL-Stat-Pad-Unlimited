@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-nfl-dark: #1a1a2e;
+  --color-nfl-card: #16213e;
+  --color-nfl-accent: #0f3460;
+  --color-nfl-gold: #ffd700;
+  --color-nfl-green: #4caf50;
+}
+
+@layer base {
+  body {
+    @apply bg-nfl-dark text-white font-sans antialiased;
+  }
+}
+
+.team-gradient {
+  background: linear-gradient(135deg, var(--team-color-1) 0%, var(--team-color-2) 100%);
+}
+
+.percentile-tint-100 { @apply bg-nfl-gold/20; }
+.percentile-tint-95 { @apply bg-green-500/20; }
+.percentile-tint-75 { @apply bg-blue-500/20; }
+.percentile-tint-50 { @apply bg-purple-500/20; }
+.percentile-tint-low { @apply bg-red-500/20; }
+
